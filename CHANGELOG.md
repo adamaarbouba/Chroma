@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to Arch Theme Manager are documented here.
+All notable changes to Chroma are documented here.
 
 ## [Unreleased]
 

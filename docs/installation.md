@@ -1,6 +1,6 @@
 # Installation
 
-Arch Theme Manager is designed for Arch Linux with Hyprland.
+Chroma is designed for Arch Linux with Hyprland.
 
 ## Supported Integrations
 

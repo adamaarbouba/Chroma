@@ -1,4 +1,4 @@
-# Arch Theme Manager - Zsh integration
+# Chroma - Zsh integration
 
 ATM_CONFIG_HOME="${XDG_CONFIG_HOME:-$HOME/.config}/arch-theme-manager"
 
