@@ -1,6 +1,6 @@
 # Architecture
 
-Arch Theme Manager separates theme data, validation, orchestration, state, theme management, exporting, and desktop-specific integrations.
+Chroma separates theme data, validation, orchestration, state, theme management, exporting, and desktop-specific integrations.
 
 ## High-Level Flow
 

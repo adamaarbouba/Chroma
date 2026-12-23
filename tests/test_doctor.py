@@ -310,7 +310,7 @@ def test_running_neovim_without_socket_fails(
 
     assert (
         "FAIL",
-        ("Neovim is running but Arch Theme Manager RPC directory is missing"),
+        ("Neovim is running but Chroma RPC directory is missing"),
     ) in results
 
 
@@ -407,7 +407,7 @@ def test_unresponsive_neovim_socket_fails(
 
         assert (
             "FAIL",
-            ("No responsive Arch Theme Manager Neovim RPC instances were found"),
+            ("No responsive Chroma Neovim RPC instances were found"),
         ) in results
 
         assert (

@@ -58,7 +58,7 @@ class ThemeDoctor:
 
         checks.extend(self._check_hyprland())
 
-        print("Arch Theme Manager Doctor")
+        print("Chroma Doctor")
 
         print()
 
@@ -646,7 +646,7 @@ class ThemeDoctor:
                 (
                     "FAIL",
                     "Neovim is running but "
-                    "Arch Theme Manager RPC "
+                    "Chroma RPC "
                     "directory is missing",
                 )
             ]
@@ -670,7 +670,7 @@ class ThemeDoctor:
                 (
                     "FAIL",
                     "Neovim is running but "
-                    "no Arch Theme Manager "
+                    "no Chroma "
                     "RPC socket is registered",
                 )
             ]
@@ -719,8 +719,8 @@ class ThemeDoctor:
             results.append(
                 (
                     "FAIL",
-                    "No responsive Arch Theme "
-                    "Manager Neovim RPC "
+                    "No responsive Chroma "
+                    "Neovim RPC "
                     "instances were found",
                 )
             )

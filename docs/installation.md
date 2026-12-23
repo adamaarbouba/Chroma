@@ -1,6 +1,6 @@
 # Installation
 
-Arch Theme Manager is designed for Arch Linux with Hyprland.
+Chroma is designed for Arch Linux with Hyprland.
 
 ## Supported Integrations
 
@@ -20,8 +20,8 @@ The manager currently supports:
 Clone the repository:
 
 ```bash
-git clone https://github.com/adamaarbouba/Arch_theme_manager.git
-cd Arch_theme_manager
+git clone https://github.com/adamaarbouba/Chroma.git
+cd Chroma
 ```
 
 Run the installer:

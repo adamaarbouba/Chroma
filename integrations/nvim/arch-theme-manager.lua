@@ -1,4 +1,4 @@
--- Arch Theme Manager
+-- Chroma
 -- Neovim runtime integration.
 --
 -- This file:
@@ -48,7 +48,7 @@ local function load_theme()
 
 	if not ok then
 		vim.schedule(function()
-			vim.notify("Arch Theme Manager: " .. tostring(error_message), vim.log.levels.ERROR)
+			vim.notify("Chroma: " .. tostring(error_message), vim.log.levels.ERROR)
 		end)
 
 		return false
@@ -65,7 +65,7 @@ vim.api.nvim_create_user_command("ArchThemeReload", function()
 	load_theme()
 end, {
 	force = true,
-	desc = "Reload Arch Theme Manager theme",
+	desc = "Reload Chroma theme",
 })
 
 -- ============================================================
@@ -84,7 +84,7 @@ local server_ok, server_result = pcall(vim.fn.serverstart, socket_path)
 if not server_ok then
 	vim.schedule(function()
 		vim.notify(
-			"Arch Theme Manager: " .. "could not register Neovim socket: " .. tostring(server_result),
+			"Chroma: " .. "could not register Neovim socket: " .. tostring(server_result),
 			vim.log.levels.WARN
 		)
 	end)

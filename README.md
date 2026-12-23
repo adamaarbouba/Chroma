@@ -1,8 +1,10 @@
-# Arch Theme Manager
+# Chroma
+
+*Formerly Arch Theme Manager.*
 
 A modular theme orchestrator for **Arch Linux + Hyprland**.
 
-Arch Theme Manager applies a single theme across multiple desktop components and applications from one unified theme manifest.
+Chroma applies a single theme across multiple desktop components and applications from one unified theme manifest.
 
 ## Preview
 
@@ -55,5 +57,5 @@ Arch Theme Manager applies a single theme across multiple desktop components and
 Clone the repository:
 
 ```bash
-git clone https://github.com/adamaarbouba/Arch_theme_manager.git
-cd Arch_theme_manager
+git clone https://github.com/adamaarbouba/Chroma.git
+cd Chroma

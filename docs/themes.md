@@ -358,7 +358,7 @@ Exports use a temporary staging directory before being moved into their final de
 
 When `--force` is used, the existing export is temporarily moved aside before the new export replaces it.
 
-If replacement fails, Arch Theme Manager attempts to restore the previous export.
+If replacement fails, Chroma attempts to restore the previous export.
 
 Internal themes cannot be exported.
 
@@ -430,4 +430,4 @@ Use:
 themectl doctor
 ```
 
-at any time to inspect the health of Arch Theme Manager and its desktop integrations.
+at any time to inspect the health of Chroma and its desktop integrations.
