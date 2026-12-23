@@ -57,5 +57,5 @@ Chroma applies a single theme across multiple desktop components and application
 Clone the repository:
 
 ```bash
-git clone https://github.com/adamaarbouba/Arch_theme_manager.git
-cd Arch_theme_manager
+git clone https://github.com/adamaarbouba/Chroma.git
+cd Chroma
